@@ -1,6 +1,6 @@
 
 This small project is the final assignment from the coursera data science specialization (exploratory-data-analysis) course offered by Johns Hopkins University
-
+```r
 #read the data
 NEI <- readRDS("summarySCC_PM25.rds")
 SCC <- readRDS("Source_Classification_Code.rds")
