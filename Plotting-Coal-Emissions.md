@@ -34,6 +34,8 @@ barplot(
 dev.copy(png, file="plot2.png", width=800, height=600)
 dev.off()  
 ```
+![](https://github.com/f-benoit/Plotting-Coal-Emissions/blob/master/plot2.png)
+
 ```r
 
 #3
@@ -57,7 +59,8 @@ ggplot(totEmBaltimore,aes(factor(year),Emissions,fill=type)) +
   theme(plot.title = element_text(hjust = 0.5))
 ggsave("plot3_otherversion.png")  
 ```
-
+![](https://github.com/f-benoit/Plotting-Coal-Emissions/blob/master/plot3.png)
+![](https://github.com/f-benoit/Plotting-Coal-Emissions/blob/master/plot3_otherversion.png)
 ```r
 
 #Find all coal combustion-related sources
@@ -75,6 +78,7 @@ ggplot(data=totEmCoal,
   theme(plot.title = element_text(hjust = 0.5))
 ggsave("plot4.png")  
 ```
+![](https://github.com/f-benoit/Plotting-Coal-Emissions/blob/master/plot4.png)
 
 ```r
 
@@ -92,6 +96,7 @@ ggplot(data=totEmBaltVehicles,
   theme(plot.title = element_text(hjust = 0.5))
 ggsave("plot5.png")  
 ```
+![](https://github.com/f-benoit/Plotting-Coal-Emissions/blob/master/plot5.png)
 
 ```r
 
@@ -109,3 +114,4 @@ ggplot(data=totEmBaltLAVehicles,
   theme(plot.title = element_text(hjust = 0.5))
 ggsave("plot6.png")  
 ```
+![](https://github.com/f-benoit/Plotting-Coal-Emissions/blob/master/plot6.png)
