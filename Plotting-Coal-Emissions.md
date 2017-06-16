@@ -17,5 +17,5 @@ barplot(
 )
 dev.copy(png, file="plot1.png", width=800, height=600)
 dev.off()  
-'''
+```
 ![](https://github.com/f-benoit/Plotting-Coal-Emissions/blob/master/plot1.png)
